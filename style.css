@@ -40,6 +40,7 @@ body {
 .sidehead {
     display: flex;
     align-items: center;
+    gap: 1em;
 }
 
 .logo {
@@ -49,6 +50,9 @@ body {
 .header {
     grid-area: header;
     padding: 1em 2em;
+    position: relative;
+    z-index: 10;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1)
 }
 
 main {
@@ -60,10 +64,53 @@ main {
     grid-template-areas: 
     "yourproject announcements"
     "yourproject trending";
+    padding: 1.5em 1em;
 }
 
 .yourprojects {
     grid-area: yourproject;
+}
+
+.litle-set>svg {
+    height: 1.5em;
+}
+
+.litle-set {
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    gap: 1.5em;
+    margin-top: auto;
+}
+
+h5 {
+    font-size: 18px;
+    margin: 18px 0 0 0;
+}
+
+.card-word {
+    display: flex;
+    flex-direction: column;
+    align-items: left;   
+}
+
+.word {
+    margin-top: 6px;
+    margin-bottom: 3em;
+    color: #717171;
+}
+
+.your {
+    position: relative;
+    top: -0.3em;
+    font-style: 20px;
+}
+
+.project {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(18em,1fr));
+    gap: 1.5em;
+
 }
 
 .announcements {
@@ -72,6 +119,7 @@ main {
 
 .trending {
     grid-area: trending;
+    box-shadow: 2px 4px 6px rgba(0,0,0,0.1)
 }
 
 svg {
@@ -168,4 +216,66 @@ ul {
     color: white;
     padding: 0.5em 1.5em;
     border-radius: 3em;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    border-left: 0.5em solid #f59e0b;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 2px 4px 6px rgba(0,0,0,0.1)
+}
+
+.ament {
+    background-color: white;
+    border-radius: 8px;
+    padding: 2em;
+    font-size: 14px;
+    box-shadow: 2px 4px 6px rgba(0,0,0,0.1)
+}
+
+.trend {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1.5em;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    padding-top: 12.5px;
+    padding-bottom: 12.5px;
+}
+
+.neirong {
+    color: #717171;
+    border-bottom: 1px solid #717171;
+    padding-bottom: 1.5em;
+    margin-top: 4px;
+}
+
+.neirong2 {
+    color: #717171;
+    margin-top: 4px;
+}
+
+.avatar-circle {
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    flex: 0 0 ;
+}
+
+.user {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+p {
+    margin: 4px 0;
+}
+
+.a {
+    color: #717171;
 }
